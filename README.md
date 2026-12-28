@@ -1,16 +1,12 @@
-## Hi there 👋
+## Shane Moore
 
-<!--
-**drunstunbaihq3/drunstunbaihq3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+| | |
+| :--- | :--- |
+| **Role** | DevOps Engineer |
+| **Location** | Vancouver, Canada |
+| **Stack** | Bash · Kotlin · React · Rails |
+| **Learning** | C# |
+| **Building** | a developer portfolio |
+| **Offline** | reading sci-fi |
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> Done is better than perfect.
